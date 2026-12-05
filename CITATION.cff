@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the Brown University course report when referring to this analysis."
+title: "Forecasting Premier League Football Outcomes Using Machine Learning"
+type: software
+authors:
+  - family-names: Tennant
+    given-names: Nikolai
+    orcid: "https://orcid.org/0009-0006-0563-2105"
+repository-code: "https://github.com/nikolaitennant/Premier-League-Result-Projections"
+url: "https://nikolaitennant.com/reports/premier-league/"
+preferred-citation:
+  type: report
+  title: "Forecasting Premier League Football Outcomes Using Machine Learning"
+  authors:
+    - family-names: Tennant
+      given-names: Nikolai
+      orcid: "https://orcid.org/0009-0006-0563-2105"
+  institution:
+    name: Brown University
+  year: 2022
+  month: 12
+  url: "https://nikolaitennant.com/reports/originals/premier-league.pdf"
+  notes: "Course report for DATA 1030, 9 December 2022."
